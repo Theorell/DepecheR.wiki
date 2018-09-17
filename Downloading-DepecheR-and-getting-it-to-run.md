@@ -1,1 +1,1 @@
-Welcome to the DepecheR wiki! This will hopefully be developed more and more as the package is used and we get feedback. Here he have tried to compile some information on how to download and start running DepecheR. 
+Welcome to the DepecheR wiki! 
