@@ -5,7 +5,7 @@ If you have large datasets (i.e. more than 10000 events), I am sure you would li
 
 For OSX users, this is (unveliveably still) a bit harder, as there is no openMP support in the standard clang compilers (leading to a constant problem when very fast implementations of R packages should be implemented). There is a constant rumor that this should change, but it has been an apparent problem over the past three years. There are different ways around it though, but the one that has worked for me is found at the [citrus](https://github.com/nolanlab/citrus/wiki/Installing-Citrus) package installation page. I will repeat it here, to make it more accessible: 
 
-First, download and install Xcode[Xcode](https://itunes.apple.com/us/app/xcode/id497799835) and install the Xcode command line tools by opening the Terminal (found among the Utilities) and typing:
+First, download and install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835) and install the Xcode command line tools by opening the Terminal (found among the Utilities) and typing:
 
 `xcode-select --install`
 
